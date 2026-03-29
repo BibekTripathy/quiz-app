@@ -1,0 +1,110 @@
+/* App.css */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Roboto', sans-serif;
+  background-color: teal;
+  color: DarkSlateGray;
+}
+
+.app-background {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app-title {
+  color: Black;
+  margin-bottom: 30px;
+  font-size: 2.5rem;
+}
+
+.quiz-container {
+  background-color: White;
+  border: 2px solid LightGray;
+  border-radius: 12px;
+  padding: 30px;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.progress {
+  font-size: 0.9rem;
+  color: DarkSlateGray;
+  margin-bottom: 20px;
+  text-align: right;
+  font-weight: bold;
+}
+
+.question-card, .results-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.question-text {
+  font-size: 1.5rem;
+  color: Black;
+  margin-bottom: 25px;
+}
+
+.options-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 100%;
+}
+
+.option-button, .restart-button {
+  background-color: AliceBlue;
+  color: RoyalBlue;
+  border: 2px solid RoyalBlue;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  font-weight: 600;
+}
+
+.option-button:hover, .restart-button:hover {
+  background-color: RoyalBlue;
+  color: White;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(65, 105, 225, 0.2);
+}
+
+.results-title {
+  font-size: 2rem;
+  color: Black;
+  margin-bottom: 10px;
+}
+
+.score-text {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: DarkSlateGray;
+}
+
+.feedback {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.feedback.excellent {
+  color: SeaGreen;
+}
+
+.feedback.practice {
+  color: DarkOrange;
+}
+
+.restart-button {
+  width: 100%;
+}
